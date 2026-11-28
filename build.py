@@ -24,7 +24,7 @@ TEMPLATES = ROOT / "templates"
 # output file -> template, the prefix of its title/description keys in content.txt, and
 # the photo to preload at the top of the page ("" for none).
 PAGES = {
-    "index.html": ("index.html", "home", "images/hero-forest.jpg"),
+    "index.html": ("index.html", "home", "images/hero-tree-lake.jpg"),
     "therapies.html": ("therapies.html", "therapies", "images/banner-ferns.jpg"),
     "about.html": ("about.html", "about", "images/banner-canopy.jpg"),
     "fees.html": ("fees.html", "fees", "images/banner-canopy.jpg"),

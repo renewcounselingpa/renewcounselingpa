@@ -137,7 +137,7 @@ To swap a photo, replace the file in `images/` **using the same filename**.
 
 | File | Where it's used | Shape / size |
 |---|---|---|
-| `hero-forest.jpg` | Home, top banner (set in CSS) | Wide, 1920×1100 |
+| `hero-tree-lake.jpg` | Home, top banner (set in CSS) | Wide, 1920×1100 |
 | `elisa-yost.jpg` | Home intro, About page, Contact form (small circle) | Portrait 4:5 |
 | `headshot-3.jpg` | About, "My approach" | 4:3, 1200×900 |
 | `office-plants.jpg` | Home, "Three simple steps" | 4:3, 1200×900 |
