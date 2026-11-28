@@ -145,7 +145,7 @@ To swap a photo, replace the file in `images/` **using the same filename**.
 | `banner-ferns.jpg`, `banner-canopy.jpg`, `banner-path.jpg` | Page banners | Wide, 1920×700 |
 | `cta-leaves.jpg` | "Get in touch" bands (set in CSS) | Wide, 1920×900 |
 | `logo.svg` | Header, footer, 404 page, browser tab | Vector |
-| `favicon-32.png`, `favicon-48.png`, `apple-touch-icon.png`, `icon-512.png` | Browser tab and home-screen icons | Made from `logo.svg` |
+| `favicon.svg`, `favicon-32.png`, `favicon-48.png`, `apple-touch-icon.png`, `icon-512.png` | Browser tab and home-screen icons | Made from `logo.svg` on a cream background |
 | `og-image.jpg` | Preview image when a link is shared | 1200×630 |
 
 - Resize photos to about 2000px wide or less and save as JPEG at 75–80% quality.
@@ -286,7 +286,6 @@ Run through this after significant changes:
 
 - A photo of Elisa in her office to replace the plants photo in `images/headshot-3.jpg` (update `about_approach_photo_alt` in `content.txt` to match).
 - A larger portrait: `images/elisa-yost.jpg` is only 320×400, and a 1000×1250 original would look sharper.
-- The final fig-tree logo in `images/logo.svg`, then recreate the icons and `og-image.jpg`.
 - Keep outside listings consistent with the site: the Psychology Today profile (website link, payment methods, insurance, phone number) and the NPI registry record (<https://nppes.cms.hhs.gov>). Create or claim a Google Business Profile for the office.
 - Submit `sitemap.xml` in Google Search Console.
 
