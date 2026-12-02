@@ -148,7 +148,7 @@ To swap a photo, replace the file in `images/` **using the same filename**.
 | `favicon.svg`, `favicon-32.png`, `favicon-48.png`, `apple-touch-icon.png`, `icon-512.png` | Browser tab and home-screen icons | Made from `logo.svg` on a cream background |
 | `og-image.jpg` | Preview image when a link is shared | 1200×630 |
 
-- Resize photos to about 2000px wide or less and save as JPEG at 75–80% quality.
+- Resize photos to about 2000px wide or less and save as JPEG at 75–80% quality, aiming for under ~500 KB each. Photos straight from a camera or phone (often 5–35 MB) make pages load very slowly.
 - Banners and CTA bands have text over them, so choose calm photos and check readability.
 - When a photo changes, update its alt text in `content.txt` (the `…_alt` lines). CSS background images are decorative and have no `alt`.
 - When the logo changes, recreate the four icon PNGs and `og-image.jpg` from it.
